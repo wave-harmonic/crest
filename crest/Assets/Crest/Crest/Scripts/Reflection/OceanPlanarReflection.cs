@@ -375,7 +375,9 @@ namespace Crest
             _camReflections.orthographicSize = _camViewpoint.orthographicSize;
             _camReflections.allowMSAA = _allowMSAA;
             _camReflections.aspect = _camViewpoint.aspect;
+#pragma warning disable CS0618 // Type or member is obsolete
             _camReflections.useOcclusionCulling = !_disableOcclusionCulling && _camViewpoint.useOcclusionCulling;
+#pragma warning restore CS0618 // Type or member is obsolete
         }
 
         // On-demand create any objects we need for water

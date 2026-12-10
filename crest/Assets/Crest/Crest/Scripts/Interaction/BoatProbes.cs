@@ -162,7 +162,7 @@ namespace Crest
             }
             _queryPoints[_forcePoints.Length] = transform.position;
 
-            collProvider.Query(GetHashCode(), ObjectWidth, _queryPoints, _queryResultDisps, null, _queryResultVels);
+            collProvider.Query(this.GetEntityHashCode(), ObjectWidth, _queryPoints, _queryResultDisps, null, _queryResultVels);
 
             if (_debug._drawQueries)
             {

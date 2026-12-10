@@ -86,7 +86,7 @@ namespace Crest
 
             if (_useDisplacements)
             {
-                if (collProvider.RetrieveSucceeded(collProvider.Query(GetHashCode(), _objectWidth, _samplePositions, _resultDisps, _useNormals ? _resultNorms : null, null)))
+                if (collProvider.RetrieveSucceeded(collProvider.Query(this.GetEntityHashCode(), _objectWidth, _samplePositions, _resultDisps, _useNormals ? _resultNorms : null, null)))
                 {
                     for (int i = 0; i < _steps; i++)
                     {
@@ -105,7 +105,7 @@ namespace Crest
             }
             else
             {
-                if (collProvider.RetrieveSucceeded(collProvider.Query(GetHashCode(), _objectWidth, _samplePositions, _resultHeights, _useNormals ? _resultNorms : null, null)))
+                if (collProvider.RetrieveSucceeded(collProvider.Query(this.GetEntityHashCode(), _objectWidth, _samplePositions, _resultHeights, _useNormals ? _resultNorms : null, null)))
                 {
                     for (int i = 0; i < _steps; i++)
                     {

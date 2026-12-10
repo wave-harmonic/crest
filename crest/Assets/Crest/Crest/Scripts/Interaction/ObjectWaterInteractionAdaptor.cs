@@ -43,7 +43,7 @@ namespace Crest
             }
 
             _queryPoints[0] = transform.position;
-            var result = OceanRenderer.Instance.CollisionProvider.Query(GetHashCode(), ObjectWidth, _queryPoints, _resultDisps, null, null);
+            var result = OceanRenderer.Instance.CollisionProvider.Query(this.GetEntityHashCode(), ObjectWidth, _queryPoints, _resultDisps, null, null);
             if (OceanRenderer.Instance.CollisionProvider.RetrieveSucceeded(result))
             {
                 _hasWaterData = true;

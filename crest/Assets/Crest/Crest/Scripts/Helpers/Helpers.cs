@@ -533,4 +533,22 @@ namespace Crest
         }
     }
 
+    static class Extensions
+    {
+#if !UNITY_6000_3_OR_NEWER
+        internal static int GetEntityId(this Object @this)
+        {
+            return @this.GetInstanceID();
+        }
+#endif
+
+        internal static int GetEntityHashCode(this Object @this)
+        {
+#if UNITY_6000_3_OR_NEWER
+            return @this.GetEntityId().GetHashCode();
+#else
+            return @this.GetHashCode();
+#endif
+        }
+    }
 }

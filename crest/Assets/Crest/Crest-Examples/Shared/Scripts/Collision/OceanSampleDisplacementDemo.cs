@@ -53,7 +53,7 @@ namespace Crest.Examples
 
             var collProvider = OceanRenderer.Instance.CollisionProvider;
 
-            var status = collProvider.Query(GetHashCode(), _minGridSize, _markerPos, _resultDisps, _resultNorms, _resultVels);
+            var status = collProvider.Query(this.GetEntityHashCode(), _minGridSize, _markerPos, _resultDisps, _resultNorms, _resultVels);
 
             if (collProvider.RetrieveSucceeded(status))
             {

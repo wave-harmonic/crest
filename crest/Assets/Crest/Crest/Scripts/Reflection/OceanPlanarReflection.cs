@@ -395,11 +395,11 @@ namespace Crest
                 Debug.Assert(SystemInfo.SupportsRenderTextureFormat(format), "Crest: The graphics device does not support the render texture format " + format.ToString());
                 _reflectionTexture = new RenderTexture(_textureSize, _textureSize, _stencil ? 24 : 16, format)
                 {
-                    name = "__WaterReflection" + GetHashCode(),
+                    name = "__WaterReflection" + this.GetEntityHashCode(),
                     isPowerOfTwo = true,
                 };
                 _reflectionTexture.Create();
-                PreparedReflections.Register(currentCamera.GetHashCode(), _reflectionTexture);
+                PreparedReflections.Register(currentCamera.GetEntityHashCode(), _reflectionTexture);
             }
 
             // Camera for reflection
@@ -459,7 +459,7 @@ namespace Crest
         {
             if (_camViewpoint != null)
             {
-                PreparedReflections.Remove(_camViewpoint.GetHashCode());
+                PreparedReflections.Remove(_camViewpoint.GetEntityHashCode());
             }
 
             if (_camReflections)

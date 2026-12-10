@@ -181,7 +181,7 @@ namespace Crest
             {
                 // Only done here because current camera is defined. This could be done just once, probably on the OnRender function
                 // or similar on the OceanPlanarReflection script?
-                var reflTex = PreparedReflections.GetRenderTexture(camera.GetHashCode());
+                var reflTex = PreparedReflections.GetRenderTexture(camera.GetEntityHashCode());
                 if (reflTex)
                 {
                     _mpb.SetTexture(sp_ReflectionTex, reflTex);
